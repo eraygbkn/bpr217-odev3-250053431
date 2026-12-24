@@ -1,4 +1,4 @@
-# BPR 217 Ödev 3 - Arayüzler, Karşılaştırma ve İstisna Yönetimi
+# BPR 217 Ödev 3 – Arayüzler, Karşılaştırma ve İstisna Yönetimi
 
 - Ders Kodu: BPR 217
 - Ders Adı: Nesne Yönelimli Programlama
@@ -8,8 +8,8 @@
 - Ödev Adı: Arayüzler, Karşılaştırma ve İstisna Yönetimi
 - Öğrenci Adı Soyadı: Eray Göğebakan
 - Öğrenci No: 250053431
-- Program: bilgisayar programcılığı
-- GitHub Kullanıcı Adı:eraygbkn
+- Program: Bilgisayar Programcılığı
+- GitHub Kullanıcı Adı: eraygbkn
 - GitHub Repo Linki: https://github.com/eraygbkn/bpr217-odev3-250053431
-- programı çalıştırmak için: 
-  - main methodunu çalıştırınız.
+- Programı çalıştırmak için:
+  - `Main.java` içindeki `main` metodu çalıştırılır.

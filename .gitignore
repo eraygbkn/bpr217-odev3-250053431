@@ -1,14 +1,12 @@
 # Java
 *.class
-*.jar
-*.war
-*.ear
-.build/
+out/
 
 # IntelliJ IDEA
 .idea/
-out/
+.idea/workspace.xml
 
 # OS files
 .DS_Store
 Thumbs.db
+
