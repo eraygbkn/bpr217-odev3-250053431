@@ -1,0 +1,14 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+.build/
+
+# IntelliJ IDEA
+.idea/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
